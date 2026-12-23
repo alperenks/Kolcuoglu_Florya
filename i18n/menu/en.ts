@@ -53,7 +53,7 @@ const menuEn: MenuTranslation = {
     m1: {
       name: 'Kolcuoğlu Special Menu',
       description:
-        '6 mezes, seasonal salad, Adana ezme, çiğ köfte, hummus with pastırma, chicken and mushroom sauté, bite-sized lahmacun, fire-roasted aubergine, Metre Kebab (Adana kebab, sarma beyti, chicken wings, chicken şiş, ribs), fruit platter (6 kinds), desserts (3 kinds), a soft drink, tea and coffee.',
+        '6 mezes, seasonal salad, Adana ezme, çiğ köfte, hummus with pastırma, chicken and mushroom sauté, bite-sized lahmacun, fire-roasted aubergine, Metre Kebab (Adana kebab, sarma beyti, chicken wings, chicken şiş), fruit platter (6 kinds), desserts (3 kinds), a soft drink, tea and coffee.',
     },
 
     // Mezes
