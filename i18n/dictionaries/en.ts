@@ -320,7 +320,7 @@ const en: Dictionary = {
         { title: 'Mezes', items: 'A Selection of 6 Mezes' },
         { title: 'Salads', items: 'Seasonal Salad · Adana Ezme · Çiğ Köfte' },
         { title: 'Hot Starters', items: 'Hummus with Pastırma · Chicken & Mushroom Sauté · Bite-Sized Lahmacun · Fire-Roasted Aubergine' },
-        { title: 'Main Course', items: 'Metre Kebab', note: '(Adana Kebab, Sarma Beyti, Chicken Wings, Chicken Şiş, Ribs)' },
+        { title: 'Main Course', items: 'Metre Kebab', note: '(Adana Kebab, Sarma Beyti, Chicken Wings, Chicken Şiş)' },
         { title: 'Fruit & Desserts', items: 'Fruit Platter (6 kinds) · Desserts (3 kinds)' },
         { title: 'Drinks', items: 'Şalgam · Ayran · Fanta · Cola · Fruit Juice', note: '+ Tea & Turkish Coffee on the House' },
       ],
@@ -400,7 +400,7 @@ const en: Dictionary = {
       },
       {
         title: 'Main Course',
-        groups: [{ label: '', text: 'Metre Kebab — Adana, Sarma Beyti, wings, chicken skewer + lamb skewer or ribs' }],
+        groups: [{ label: '', text: 'Metre Kebab — Adana, Sarma Beyti, wings, chicken skewer' }],
       },
       {
         title: 'Fruit, Dessert and Drinks',

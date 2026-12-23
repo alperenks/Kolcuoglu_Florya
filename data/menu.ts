@@ -28,7 +28,7 @@ export const menuItems: MenuItem[] = [
   {
     id: 'm1',
     name: 'Kolcuoğlu Menü',
-    description: '6 Çeşit Meze, Mevsim Salata, Adana Ezme, Çiğ Köfte, Pastırmalı Humus, Mantarlı Tavuk Sote, Fındık Lahmacun, Patlıcan Söğürme, Metrelik Kebap (Adana, Sarma Beyti, Kanat, Tavuk Şiş, Kaburga), Serpme Meyve (6 Çeşit), Tatlı (3 Çeşit), Meşrubat, Çay, Kahve.',
+    description: '6 Çeşit Meze, Mevsim Salata, Adana Ezme, Çiğ Köfte, Pastırmalı Humus, Mantarlı Tavuk Sote, Fındık Lahmacun, Patlıcan Söğürme, Metrelik Kebap (Adana, Sarma Beyti, Kanat, Tavuk Şiş), Serpme Meyve (6 Çeşit), Tatlı (3 Çeşit), Meşrubat, Çay, Kahve.',
     price: 1800,
     categorySlug: 'fiks-menu',
     imageUrl: '/images/kolcuoglu-florya-ozel-menu-metrelik-kebap.jpg',

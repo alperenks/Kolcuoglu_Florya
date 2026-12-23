@@ -321,7 +321,7 @@ const tr = {
         { title: 'Mezeler', items: '6 Çeşit Meze' },
         { title: 'Salatalar', items: 'Mevsim Salata · Adana Ezme · Çiğ Köfte' },
         { title: 'Ara Sıcaklar', items: 'Pastırmalı Humus · Mantarlı Tavuk Sote · Fındık Lahmacun · Patlıcan Söğürme' },
-        { title: 'Ana Yemek', items: 'Metrelik Kebap', note: '(Adana, Sarma Beyti, Kanat, Tavuk Şiş, Kaburga)' },
+        { title: 'Ana Yemek', items: 'Metrelik Kebap', note: '(Adana, Sarma Beyti, Kanat, Tavuk Şiş)' },
         { title: 'Meyve ve Tatlılar', items: 'Serpme Meyve (6 çeşit) · Tatlı (3 çeşit)' },
         { title: 'Meşrubatlar', items: 'Şalgam · Ayran · Fanta · Kola · Meyve Suyu', note: '+ Çay & Türk Kahvesi İkramı' },
       ] as { title: string; items: string; note?: string }[],
@@ -403,7 +403,7 @@ const tr = {
       },
       {
         title: 'Ana Yemek',
-        groups: [{ label: '', text: 'Metrelik Kebap — Adana, Sarma Beyti, Kanat, Tavuk Şiş + Kuzu Şiş veya Kaburga' }],
+        groups: [{ label: '', text: 'Metrelik Kebap — Adana, Sarma Beyti, Kanat, Tavuk Şiş' }],
       },
       {
         title: 'Meyve, Tatlı ve İçecekler',
